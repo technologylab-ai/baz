@@ -1,7 +1,7 @@
 # Mustache templates
 
 Baz renders Mustache with a [pure Zig, MIT-licensed library](https://github.com/technologylab-ai/mustache-zig),
-ported to exact Zig 0.17.0 and extended with explicit rendering limits.
+ported to exact Zig 0.17.1 and extended with explicit rendering limits.
 Parse templates once at startup. Pass ordinary typed Zig data to a handler;
 render directly into its reserved response storage.
 

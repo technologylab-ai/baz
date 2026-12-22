@@ -3,7 +3,7 @@
 See Baz's connection limit for yourself. Open two connections, try a third,
 then release a slot and try again. You control each step from your terminal.
 
-**Allow about five minutes.** You need two terminals, exact Zig 0.17.0, Python 3,
+**Allow about five minutes.** You need two terminals, exact Zig 0.17.1, Python 3,
 and a checkout of Baz. The client uses Python's standard library; there are no
 Python packages to install. The website is your guide; the server and clients
 run locally on your machine.
@@ -22,7 +22,7 @@ cd baz
 ```
 
 If you already have a checkout, open it in your terminal and run `git pull --ff-only`
-to get this walkthrough. Check `zig version`: it must print `0.17.0`.
+to get this walkthrough. Check `zig version`: it must print `0.17.1`.
 
 In **terminal 1**, from the Baz directory, run:
 

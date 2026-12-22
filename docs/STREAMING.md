@@ -25,8 +25,8 @@ Call [`ctx.response.stream(status, content_type, options)`](https://technologyla
 Its `writer()` returns `*std.Io.Writer`. Standard `writeAll`, `print`, and `flush`
 work; [`Stream`](https://technologylab-ai.github.io/baz/api/#baz.Stream) also provides convenience `writeAll`, `print`, and `flush` methods.
 [`copyFrom(reader, scratch)`](https://technologylab-ai.github.io/baz/api/#baz.Stream.copyFrom) copies a standard reader to the stream using explicit
-caller scratch. The raw writer has no writable destination buffer; Zig 0.16.0
-file-reader `streamRemaining` can fail with `WriterBufferUnavailable`. Use
+caller scratch. The raw writer has no writable destination buffer. If Zig 0.17.1's file reader
+requests one during `streamRemaining`, `stream.failure()` reports `WriterBufferUnavailable`. Use
 [`copyFrom`](https://technologylab-ai.github.io/baz/api/#baz.Stream.copyFrom) for that path. See the [runtime download walkthrough](APPLICATION-RECIPES.md#copy-a-runtime-file-into-a-response)
 for the runnable example, source diagnostics, HEAD, and file lifetimes.
 

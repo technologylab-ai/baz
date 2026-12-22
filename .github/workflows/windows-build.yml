@@ -26,7 +26,7 @@ jobs:
         run: |
           $ErrorActionPreference = "Stop"
           $version = (Get-Content -Raw .zig-version).Trim()
-          if ($version -cne "0.17.0") { throw "Expected the exact Zig 0.17.0 baseline" }
+          if ($version -cne "0.17.1") { throw "Expected the exact Zig 0.17.1 baseline" }
           $metadata = Get-Content -Raw .github/zig-release.json | ConvertFrom-Json
           if ($metadata.version -cne $version) { throw 'Compiler metadata version mismatch' }
           $artifact = $metadata.artifacts.PSObject.Properties["x86_64-windows"].Value

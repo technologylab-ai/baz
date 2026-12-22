@@ -41,24 +41,24 @@
   },
   {
     "name": "Zig Autodoc and standard library",
-    "version": "0.17.0",
-    "source": "https://ziglang.org/download/0.17.0/",
+    "version": "0.17.1",
+    "source": "https://ziglang.org/download/0.17.1/",
     "files_sha256": {
       "zig-LICENSE": "5c537d6853e005298a285d508cff9ac7192cea23576c840d485b2b586a7ff177"
     }
   },
   {
     "name": "Mustache source archive notice",
-    "revision": "f46006f04a6bb4374a34250fb01fe72daf6a39c1",
-    "source": "https://github.com/technologylab-ai/mustache-zig/tree/f46006f04a6bb4374a34250fb01fe72daf6a39c1",
+    "revision": "636196e09e6c2c9b2f40d569ee05d53f9ebe8257",
+    "source": "https://github.com/technologylab-ai/mustache-zig/tree/636196e09e6c2c9b2f40d569ee05d53f9ebe8257",
     "files_sha256": {
       "mustache-LICENSE": "33f9d4e30896bb820c52d1565f6f38638ea891b0ba95d89c6de1ad7c051984c1"
     }
   },
   {
     "name": "zli source archive notice",
-    "revision": "36dfe7c506117af0e52533feb549282362b77e2a",
-    "source": "https://github.com/renerocksai/zli/tree/36dfe7c506117af0e52533feb549282362b77e2a",
+    "revision": "8bd4b6449e35d7fb4003f744b40ec6571c40d4d6",
+    "source": "https://github.com/renerocksai/zli/tree/8bd4b6449e35d7fb4003f744b40ec6571c40d4d6",
     "files_sha256": {
       "zli-LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
     }

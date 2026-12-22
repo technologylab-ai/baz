@@ -1,32 +1,32 @@
 {
   "artifacts": {
     "aarch64-linux": {
-      "shasum": "9e8d11661d4ae3bd57702a3832781e23ad151dde5798e16a5ccd503f65234ff8",
-      "size": "52877280",
-      "tarball": "https://ziglang.org/download/0.17.0/zig-aarch64-linux-0.17.0.tar.xz"
+      "shasum": "a1546d5646eb184437918d6635ca6b762a0e889eac09cef720ee7a1ed3fe7795",
+      "size": "52977364",
+      "tarball": "https://ziglang.org/download/0.17.1/zig-aarch64-linux-0.17.1.tar.xz"
     },
     "aarch64-macos": {
-      "shasum": "b607e9b9234790a008116ae5bdb71c6243b84b9fb42a53a9e70fde41c06c536a",
-      "size": "53985220",
-      "tarball": "https://ziglang.org/download/0.17.0/zig-aarch64-macos-0.17.0.tar.xz"
+      "shasum": "75f1bc7a1e9852f17ec9a0c1895f767c4ec56d46bc8a834920eece1d0359dd8d",
+      "size": "54001240",
+      "tarball": "https://ziglang.org/download/0.17.1/zig-aarch64-macos-0.17.1.tar.xz"
     },
     "x86_64-linux": {
-      "shasum": "1cbe9df9f27e6b78d14ccbca43b6703a404ef79ef1c463de901d7f088d4e2026",
-      "size": "57332648",
-      "tarball": "https://ziglang.org/download/0.17.0/zig-x86_64-linux-0.17.0.tar.xz"
+      "shasum": "3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a",
+      "size": "57411036",
+      "tarball": "https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz"
     },
     "x86_64-macos": {
-      "shasum": "4f9a1c5269aa17ebda5e6d3c2b89d6cbf36f7d2b22a0306e9ab98f25f95529c6",
-      "size": "59317572",
-      "tarball": "https://ziglang.org/download/0.17.0/zig-x86_64-macos-0.17.0.tar.xz"
+      "shasum": "9af07b20319fbd0c92ee46ad23e81d6a782b1aaea2cfb8dcbff35f1d2c7ddbb7",
+      "size": "59496824",
+      "tarball": "https://ziglang.org/download/0.17.1/zig-x86_64-macos-0.17.1.tar.xz"
     },
     "x86_64-windows": {
-      "shasum": "b5663f69581dcf391293fbf16c06cb80d81d806545ce618b4d0bab7f0eb8c428",
-      "size": "100268137",
-      "tarball": "https://ziglang.org/download/0.17.0/zig-x86_64-windows-0.17.0.zip"
+      "shasum": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+      "size": "100343666",
+      "tarball": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip"
     }
   },
   "signature_verification": "Ed25519 prehashed minisign archive and trusted-comment signatures verified against the official download-page public key",
   "signing_key": "RWSGOq2NVecA2UPNdBUZykf1CCb147pkmdtYxgb3Ti+JO/wCYvhbAb/U",
-  "version": "0.17.0"
+  "version": "0.17.1"
 }

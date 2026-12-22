@@ -2,19 +2,19 @@
     .name = .baz,
     .version = "0.1.0",
     .fingerprint = 0x78240498d30be4ab,
-    .minimum_zig_version = "0.17.0",
+    .minimum_zig_version = "0.17.1",
     .dependencies = .{
         .mustache = .{
-            .url = "https://github.com/technologylab-ai/mustache-zig/archive/f46006f04a6bb4374a34250fb01fe72daf6a39c1.tar.gz",
-            .hash = "mustache-0.0.1-bbBABzcvCgC4WuanXnXQ_2MQniNbAeM3FDOWUwntUJgF",
+            .url = "https://github.com/technologylab-ai/mustache-zig/archive/636196e09e6c2c9b2f40d569ee05d53f9ebe8257.tar.gz",
+            .hash = "mustache-0.0.1-bbBABzcvCgChZDpxciM2DNA8j998XLSCySaeNtt8kERv",
         },
         .zli = .{
-            .url = "https://github.com/renerocksai/zli/archive/36dfe7c506117af0e52533feb549282362b77e2a.tar.gz",
-            .hash = "zli-0.1.1-pechguIfAQBpzPujkkvs6_TK5FtWmXb3t0TUsswftHvP",
+            .url = "https://github.com/renerocksai/zli/archive/8bd4b6449e35d7fb4003f744b40ec6571c40d4d6.tar.gz",
+            .hash = "zli-0.1.1-pechguIfAQA3v-uU0nXfP47Ezr4Q5_7njruaumSUaFwY",
         },
         .bounded_http = .{
-            .url = "https://github.com/technologylab-ai/bounded-http/archive/65d584bf1a00451577235281a290303b10d0ae3b.tar.gz",
-            .hash = "bounded_http-0.1.0-N3A1uK6sEgBOVsAkQaEi3SYqOUfcF6SDDli1N6ELCyhL",
+            .url = "https://github.com/technologylab-ai/bounded-http/archive/01e8fc00245bed9011a568a69fa8790b9542c57d.tar.gz",
+            .hash = "bounded_http-0.1.0-N3A1uK6sEgDkufq0MWlxXeEkRM5UemN5SbDjeATG9YZi",
         },
     },
     .paths = .{ "build.zig", "build.zig.zon", ".zig-version", "src", "tests", "tools", "examples", "docs", "reports", ".github", "LICENSE", "README.md", "ROADMAP.md", "HANDOFF.md", "AGENTS.md" },
