@@ -24,7 +24,7 @@ const Options = struct {
     tick_ms: u32 = 1000,
 
     pub const help =
-        \\Baz example — Zig 0.17.0
+        \\Baz example — Zig 0.17.1
         \\Usage: tailscale_https --login you@example.com [options]
         \\
         \\  -h, --help                    Show this help and exit

@@ -59,7 +59,7 @@ def prepare(source, destination, roots):
     for name in FILES[:-1]:
         shutil.copyfile(source / name, destination / name)
     manifest = normalize_archive(source / 'sources.tar', destination / 'sources.tar', roots)
-    manifest['generator'] = 'Zig 0.17.0 Autodoc'
+    manifest['generator'] = 'Zig 0.17.1 Autodoc'
     manifest['files_sha256'] = {name: hashlib.sha256((destination / name).read_bytes()).hexdigest() for name in FILES}
     (destination / 'api-build.json').write_text(json.dumps(manifest, indent=2) + '\n')
 

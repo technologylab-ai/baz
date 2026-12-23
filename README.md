@@ -4,7 +4,7 @@
 
 [Website & documentation](https://technologylab-ai.github.io/baz/) · [API reference](https://technologylab-ai.github.io/baz/api/) · [All guides](docs/GUIDES.md) · [API guide](docs/APP-API.md) · [27 examples](examples/README.md)
 
-A **pure Zig** successor to [Zap](https://github.com/zigzap/zap), built in **Zig 0.17.0**
+A **pure Zig** successor to [Zap](https://github.com/zigzap/zap), built in **Zig 0.17.1**
 on [bounded/http](https://technologylab-ai.github.io/bounded-http/). It keeps Zap's typed
 App and endpoint ergonomics, with explicit memory ownership and simpler request
 data.
@@ -123,7 +123,7 @@ retained memory, bounded by the total response limit rather than staging capacit
 It selects the whole body; inserting a borrowed image between streaming writes
 is [currently unsupported](docs/STREAMING.md#current-limit-borrowed-bodies-cannot-be-inserted-into-a-stream).
 
-Use exact Zig 0.17.0 from [.zig-version](.zig-version), with Python 3 installed:
+Use exact Zig 0.17.1 from [.zig-version](.zig-version), with Python 3 installed:
 
 ```sh
 zig build run-app -Doptimize=safe -- --port 8080

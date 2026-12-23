@@ -117,7 +117,7 @@ Baz build graph. No zli code runs on the request I/O loop.
 Baz's public [`web.mustache`](https://technologylab-ai.github.io/baz/api/#baz.mustache) adapter consumes the immutable URL/hash-pinned
 [pure Zig Mustache fork](https://github.com/technologylab-ai/mustache-zig). The
 module is imported internally as `mustache_engine`; consumers use Baz's wrapper.
-The library is MIT licensed and requires exact Zig 0.17.0. We maintain this fork
+The library is MIT licensed and requires exact Zig 0.17.1. We maintain this fork
 for Baz's requirements; upstream is not required to adopt those constraints.
 No upstream PR is planned for these changes. Its parser/runtime
 changes and core-spec tests belong in that separate repository. Baz owns startup
